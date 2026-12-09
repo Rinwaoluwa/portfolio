@@ -119,7 +119,7 @@
     const T = []; let fired = false, ended = false;
     const at = (ms, f) => T.push(setTimeout(f, ms));
     const weights = [[300, 'Light 300'], [400, 'Regular 400'], [500, 'Medium 500'], [600, 'SemiBold 600'], [700, 'Bold 700'], [800, 'ExtraBold 800'], [900, 'Black 900'], ['900i', 'Black Italic 900'], [500, 'Medium 500']];
-    const tagline = 'Senior Frontend Developer';
+    const tagline = 'Senior Software Developer';
     const fire = () => { if (!fired) { fired = true; dispatchEvent(new Event('loader:done')); } };
     const end = () => { if (!ended) { ended = true; L.remove(); root.classList.remove('locked'); } };
     at(150, () => L.classList.add('on'));

@@ -1,6 +1,6 @@
 # Peter Odejobi: portfolio
 
-The personal site of **Peter A. Odejobi**, Senior Frontend Developer. I have 5+ years building fast, accessible React, Next.js and TypeScript applications, and I am relocating to Canada.
+The personal site of **Peter A. Odejobi**, Senior Software Developer. I have 5+ years building fast, accessible React, Next.js and TypeScript applications, and I am relocating to Canada.
 
 The site itself is plain HTML, CSS and JavaScript. It has no framework, no dependencies, no build step and no third-party requests.
 

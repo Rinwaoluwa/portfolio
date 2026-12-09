@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="THIS WEBSITE: &lt;/&gt;">
+<rect width="600" height="600" fill="#7d2622"/>
+<text x="300" y="104" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace" font-size="24" letter-spacing="3" fill="#f7f1e6" opacity=".8">THIS WEBSITE</text>
+<text x="300" y="356" text-anchor="middle" font-family="Inter,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="200" letter-spacing="-9" fill="#f7f1e6">&lt;/&gt;</text>
+<rect x="270" y="398" width="60" height="4" fill="#e9b44c"/>
+<text x="300" y="446" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace" font-size="22" letter-spacing="2" fill="#f7f1e6" opacity=".8">NO FRAMEWORK</text>
+</svg>

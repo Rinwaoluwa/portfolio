@@ -1,0 +1,6 @@
+# Kept on disk but not part of the published site
+media/
+
+# macOS and editor files
+.DS_Store
+.vscode/

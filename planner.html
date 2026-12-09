@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Task planner | Peter Odejobi</title>
+    <meta name="description" content="A small task planner in plain JavaScript: add, complete and delete tasks, saved in your browser.">
+    <script>document.documentElement.classList.add('js'); try { if (sessionStorage.seen) document.documentElement.classList.add('seen') } catch (e) { }</script>
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/ibm-plex-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <meta property="og:title" content="Task planner | Peter Odejobi">
+    <meta property="og:description" content="A small task planner in plain JavaScript: add, complete and delete tasks, saved in your browser.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rinwaoluwa.github.io/portfolio/planner.html">
+    <meta property="og:image" content="https://rinwaoluwa.github.io/portfolio/images/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Peter Odejobi, Senior Frontend Developer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#f1ebe0">
+    <link rel="canonical" href="https://rinwaoluwa.github.io/portfolio/planner.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><i class="dot"></i><i class="ring"><u><b></b></u></i></div>
+    <div class="peek" aria-hidden="true">
+        <div class="pc"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""><span></span></div>
+    </div>
+    <header class="pill"><a class="pi" href="mailto:peterodejobi9@gmail.com" aria-label="Email Peter"><svg
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+            </svg></a><a class="pl" href="index.html" aria-label="Home">O</a>
+        <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
+    </header>
+    <nav id="menu" class="menu" aria-label="Main" aria-hidden="true">
+        <ul>
+            <li><a href="about.html"><em>01</em><span style="--i:0">About</span></a></li>
+            <li><a href="projects.html"><em>02</em><span style="--i:1">Work</span></a></li>
+            <li><a href="contact.html"><em>03</em><span style="--i:2">Contact</span></a></li>
+        </ul>
+        <div class="mfoot"><a href="mailto:peterodejobi9@gmail.com">peterodejobi9@gmail.com</a><a target="_blank"
+                rel="noopener" href="https://linkedin.com/in/peterodejobi">LinkedIn</a><span>Senior Frontend
+                Developer</span></div>
+    </nav>
+    <main id="main" tabindex="-1">
+        <div class="page-top">
+            <p class="lab reveal">( Interactive )</p>
+            <h1 class="mg"><span class="mask"><span>Task planner</span></span></h1>
+        </div>
+        <div class="wrap">
+            <section style="padding-top:2rem">
+                <p>Add a task, tick it off when finished, or delete it. Tasks save in your browser. It is a small demo
+                    in plain JavaScript, part of <a href="projects.html#site">this website</a>.</p>
+                <form id="taskForm" class="planner-row" style="margin-top:1rem"><label for="taskInput"
+                        style="position:absolute;left:-9999px">New task</label><input id="taskInput" type="text"
+                        placeholder="e.g. Review the open pull request" required><button class="btn" type="submit"
+                        data-cursor="hover">Add task</button></form>
+                <p id="count" aria-live="polite"></p>
+                <ul id="taskList"></ul>
+            </section>
+        </div>
+    </main>
+    <footer class="call">
+        <div class="pelmet" aria-hidden="true"></div>
+        <div class="mg">
+            <p class="lab" style="margin:0">( Curtain call )</p>
+            <h2 class="big"><span class="mask"><span>Let&rsquo;s make</span></span><span class="mask"><span>something
+                        together.</span></span></h2>
+            <a class="mail fade" href="mailto:peterodejobi9@gmail.com" data-cursor="email">peterodejobi9@gmail.com</a>
+            <p class="fade" style="--i:1"><a href="projects.html">Work</a><a href="about.html">About</a><a
+                    target="_blank" rel="noopener" href="https://linkedin.com/in/peterodejobi">LinkedIn</a><a
+                    target="_blank" rel="noopener" href="https://github.com/Rinwaoluwa">GitHub</a></p>
+            <p class="fade" style="--i:2">Senior Frontend Developer &middot; Time: <time class="clk"></time> &middot;
+                &copy; 2026 Peter A. Odejobi</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="motion.js"></script>
+</body>
+
+</html>

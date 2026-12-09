@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="AI-powered product">
+<rect width="600" height="600" fill="#33203f"/>
+<text x="300" y="104" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace" font-size="24" letter-spacing="3" fill="#f7f1e6" opacity=".8">AI-POWERED PRODUCT</text>
+<rect x="250" y="150" width="240" height="64" rx="32" fill="#e9b44c"/>
+<rect x="282" y="178" width="176" height="8" rx="4" fill="#33203f"/>
+<rect x="110" y="238" width="320" height="150" rx="24" fill="#f7f1e6"/>
+<rect x="140" y="266" width="200" height="8" rx="4" fill="#33203f"/>
+<rect x="140" y="288" width="140" height="8" rx="4" fill="#33203f" opacity=".5"/>
+<rect x="140" y="344" width="22" height="20" rx="3" fill="#33203f" opacity=".5"/>
+<rect x="172" y="330" width="22" height="34" rx="3" fill="#33203f" opacity=".5"/>
+<rect x="204" y="338" width="22" height="26" rx="3" fill="#33203f" opacity=".5"/>
+<rect x="236" y="316" width="22" height="48" rx="3" fill="#e9b44c"/>
+<rect x="270" y="398" width="60" height="4" fill="#e9b44c"/>
+<text x="300" y="446" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace" font-size="22" letter-spacing="2" fill="#f7f1e6" opacity=".8">15K+ USERS</text>
+</svg>

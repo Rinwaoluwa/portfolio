@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Book a 20-minute intro call">
+<rect width="600" height="600" fill="#3d0f0d"/>
+<text x="300" y="104" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace" font-size="24" letter-spacing="3" fill="#f7f1e6" opacity=".8">INTRO CALL</text>
+<text x="300" y="246" text-anchor="middle" font-family="Inter,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="150" letter-spacing="-6" fill="#e9b44c">20</text>
+<text x="300" y="376" text-anchor="middle" font-family="Inter,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="150" letter-spacing="-6" fill="#f7f1e6">min</text>
+<rect x="270" y="408" width="60" height="4" fill="#e9b44c"/>
+<text x="300" y="456" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace" font-size="22" letter-spacing="2" fill="#f7f1e6" opacity=".8">BOOK A CALL</text>
+</svg>

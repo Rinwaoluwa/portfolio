@@ -12,7 +12,7 @@ Live at [rinwaoluwa.github.io/portfolio](https://rinwaoluwa.github.io/portfolio/
 | :--- | :--- | :--- |
 | Home | `index.html` | Type-specimen preloader, curtain hero, inline word previews, a scroll-driven ring of work cards, a pitch with a button to book a call, and how I work |
 | About | `about.html` | What the résumé leaves out (a hackathon win, team training, public speaking), a button to book a call, a short career timeline and education |
-| Work | `projects.html` | Eight pieces of work from Openspace Finance, First Bank and Consistent Trust Microfinance Bank, plus two side projects |
+| Work | `projects.html` | Eight pieces of work from Openspace Finance, First Bank and Consistent Trust Microfinance Bank, plus live product screenshots and this site as a side project |
 | Contact | `contact.html` | Direct contact details and a validated form |
 | Task planner | `planner.html` | A small demo: add, complete and delete tasks, saved in the browser |
 
@@ -49,7 +49,8 @@ portfolio/
 └── images/
     ├── profile.jpg
     ├── work-*.svg  # Artwork for the eight work cards
-    ├── side-*.svg  # Artwork for the two side projects
+    ├── side-site.svg   # Artwork for the side project
+    ├── product-*.jpg, logo-*   # Employers' public product images and logos
     ├── call.svg    # Artwork for the book-a-call card
     ├── hackathon.jpg   # Prize photo on the About page
     ├── og.jpg      # Preview image for shared links

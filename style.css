@@ -237,3 +237,9 @@ dl.kv dd{margin:0;max-width:68ch;overflow-wrap:anywhere}
 .reduce *,.reduce *::before,.reduce *::after{animation:none!important;transition:none!important}
 .reduce .grain{display:none}.reduce #loader{display:none}
 @media(prefers-reduced-motion:reduce){#loader,.grain{display:none}}
+.emp{display:flex;align-items:center;gap:.7rem}
+.emp img,.card .emp img{width:32px;height:32px;aspect-ratio:1;object-fit:contain;object-position:center;border-radius:6px;background:#fff;flex:none}
+.card:hover .emp img{transform:none}
+.card.product .im,.card.product .im img{aspect-ratio:4/3}
+.card.product .im img{object-position:center top}
+.card .links{font:.78rem var(--mono);margin-top:.9rem}.card .links a{display:inline-block;padding:.3rem 0}
